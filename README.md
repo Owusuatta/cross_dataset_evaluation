@@ -23,7 +23,7 @@ This repository is designed for researchers exploring dataset generalization, in
 Project Structure
 project_root/
 │
-├── data/
+├─data/
 │   ├── nsl_kdd/
 │   ├── bot_iot/
 │   └── ton_iot/
