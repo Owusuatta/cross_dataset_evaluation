@@ -1,0 +1,17 @@
+{
+    "NSL-KDD": {
+        "accuracy": 0.7238047363717605,
+        "f1_score": 0.839775783300392,
+        "roc_auc": null
+    },
+    "Bot-IoT": {
+        "accuracy": 1.0,
+        "f1_score": 1.0,
+        "roc_auc": null
+    },
+    "TON-IoT": {
+        "accuracy": 0.6200305810397554,
+        "f1_score": 0.7654554034922133,
+        "roc_auc": null
+    }
+}

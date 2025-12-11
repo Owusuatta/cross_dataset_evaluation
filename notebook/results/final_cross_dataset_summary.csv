@@ -1,0 +1,2 @@
+Model,Dataset,Accuracy,F1,ROC-AUC
+NSL-KDD_model,NSL-KDD,1.0,1.0,

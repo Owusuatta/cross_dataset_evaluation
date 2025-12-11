@@ -1,0 +1,9 @@
+{
+    "NSL-KDD_model": {
+        "NSL-KDD": {
+            "accuracy": 1.0,
+            "f1_score": 1.0,
+            "roc_auc": NaN
+        }
+    }
+}
